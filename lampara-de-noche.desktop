@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Lámpara de Noche
+Comment=Aplicación de luz ambiental y lámpara de noche
+Exec=/usr/bin/lampara-de-noche %u
+Icon=lampara-de-noche
+Terminal=false
+Type=Application
+Categories=Utility;Graphics;
+StartupWMClass=lampara_de_noche
+Keywords=lampara;luz;noche;nightlight;lamp;
+
